@@ -7,9 +7,24 @@ Create a mobile application that allows owners to record the books they have and
 
 In general, a user can be both an owner of their own books and a borrower of someone else's books. A borrower can borrow an available book by making a request for it. The owner can accept such a request. When the book is handed over, the book becomes borrowed. The owner can denote when a borrowed book is returned and available again.
 
-### Collaborators
+## Project Wiki Sections
+**1. Project Backlog**
 
-| Name | Username | team |
+For the project backlog, we have created an issue for each user story with rationale, its estimated size in story points, and risk level (low, medium, or high). Our backlog can be found [here](https://github.com/CMPUT301F20T18/Book-It/projects/1).
+
+**2. User Interface Mockups and Storyboard Sequences**
+
+The project UI mockups and storyboarding were created using collaborative tool figma. Our team will continue to use this tool to evolve our design and update the storyboard throughout the project. The UI mockups and storyboards can be found [here](https://github.com/CMPUT301F20T18/Book-It/wiki/Storyboard-and-Mockups).
+
+**3. Object Oriented Analysis**
+
+Our Object Oriented Analysis of our application focuses on the most important anticipated classes, interfaces, and relationships. The diagram will continue to evolve and change throughout the project. Current UML Diagram and analysis can be found [here](https://github.com/CMPUT301F20T18/Book-It/wiki/Object-Oriented-Analysis).
+
+## Collaborators
+
+Our group of 6 members have been split into two teams: back end, and front end. This allows us to work more efficiently and at a consistent pace.
+
+| Name | GitHub ID | team |
 | --- | --- | --- |
 | Shuval De Villiers | phlafoo | Front End |
 | Solomon Song  | ssong119 | Front End |
