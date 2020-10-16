@@ -1,4 +1,4 @@
-# User Interface Mockups and Storyboard Sequences:
+# User Interface Mockups and Storyboard Sequences
 
 ### UI Mockups and storyboarding completed by:
 **Shuval De Villiers, Solomon Song, and Johnathon Gill**
