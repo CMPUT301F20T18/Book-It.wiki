@@ -24,14 +24,14 @@ Our Object Oriented Analysis of our application focuses on the most important an
 
 Our group of 6 members have been split into two teams: back end, and front end. This allows us to work more efficiently and at a consistent pace.
 
-| Name | GitHub ID | team |
-| --- | --- | --- |
-| Shuval De Villiers | phlafoo | Front End |
-| Solomon Song  | ssong119 | Front End |
-| Johnathon Gil | JohnathonGil | Front End |
-| Chase Warwick | Chase-Warwick | Back End |
-| Jacob Deinum | jdeinum | Back End |
-| Sean Butler | srbutler715 | Back End |
+| Name | CCID | GitHub ID | team |
+| --- | --- | --- | --- |
+| Shuval De Villiers | shuval | phlafoo | Front End |
+| Solomon Song  | sysong1 | ssong119 | Front End |
+| Johnathon Gil | jggil | JohnathonGil | Front End |
+| Chase Warwick | warwick | Chase-Warwick | Back End |
+| Jacob Deinum | deinum | jdeinum | Back End |
+| Sean Butler | srbutler | srbutler715 | Back End |
 
 
 _CMPUT 301 project for Fall 2020 at the U of A with Professor Ken Wong_
