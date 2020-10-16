@@ -18,4 +18,5 @@ In general, a user can be both an owner of their own books and a borrower of som
 | Jacob Deinum | jdeinum | Back End |
 | Sean Butler | srbutler715 | Back End |
 
-CMPUT 301 project for Fall 2020 at the U of A with Professor Ken Wong
+
+_CMPUT 301 project for Fall 2020 at the U of A with Professor Ken Wong_
