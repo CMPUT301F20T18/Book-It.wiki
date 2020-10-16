@@ -27,7 +27,7 @@ Our group of 6 members have been split into two teams: back end, and front end. 
 | Name | CCID | GitHub ID | team |
 | --- | --- | --- | --- |
 | Shuval De Villiers | shuval | [phlafoo](https://github.com/phlafoo) | Front End |
-| Solomon Song  | sysong1 | [ssong119](https://github.com/sysong1) | Front End |
+| Solomon Song  | sysong1 | [ssong119](https://github.com/ssong119) | Front End |
 | Johnathon Gil | jggil | [JohnathonGil](https://github.com/JohnathonGil) | Front End |
 | Chase Warwick | warwick | [Chase-Warwick](https://github.com/Chase-Warwick) | Back End |
 | Jacob Deinum | deinum | [jdeinum](https://github.com/jdeinum) | Back End |
