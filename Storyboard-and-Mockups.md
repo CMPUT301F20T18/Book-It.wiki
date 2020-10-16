@@ -1,7 +1,7 @@
 # User Interface Mockups and Storyboard Sequences:
 
 ### UI Mockups and storyboarding completed by:
-### Shuval De Villiers, Solomon Song, and Johnathon Gill
+**Shuval De Villiers, Solomon Song, and Johnathon Gill**
 
 Image 1: https://github.com/CMPUT301F20T18/Book-It/blob/master/images/01-Book.png
 ![01-book](https://github.com/CMPUT301F20T18/Book-It/blob/master/images/01-Book.png)
