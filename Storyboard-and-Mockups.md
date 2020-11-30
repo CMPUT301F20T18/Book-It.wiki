@@ -3,6 +3,8 @@
 ### UI Mockups and storyboarding completed by:
 **Shuval De Villiers, Solomon Song, and Johnathon Gill**
 
+**(Update: Alterations were made based on the customer's recommendations, these changes were based on the observations made by the customer's representative, Candelario (Teacher Assistant))** 
+
 Image 1: https://raw.githubusercontent.com/CMPUT301F20T18/Book-It/master/images/01-Book.png
 ![01-book](https://github.com/CMPUT301F20T18/Book-It/blob/master/images/01-Book.png)
 
